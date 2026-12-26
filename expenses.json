@@ -1,0 +1,36 @@
+[
+    {
+         "id": 1,
+         "description": "Lunch",
+         "date": "2026-12-26",
+         "amount": "20.000000"
+    }
+,
+    {
+         "id": 3,
+         "description": "Lunch",
+         "date": "2026-12-26",
+         "amount": "20.000000"
+    }
+,
+    {
+         "id": 4,
+         "description": "Lunch",
+         "date": "2026-12-26",
+         "amount": "20.000000"
+    }
+,
+    {
+         "id": 5,
+         "description": "Lunch",
+         "date": "2026-12-26",
+         "amount": "20.000000"
+    }
+,
+    {
+         "id": 6,
+         "description": "Lunch",
+         "date": "2026-12-26",
+         "amount": "20.000000"
+    }
+]
