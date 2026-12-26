@@ -2,7 +2,9 @@
 
 A lightweight C++20 command-line application for tracking personal expenses stored locally in a JSON file (`expenses.json`).
 
-Built based on the [roadmap.sh Expense Tracker](https://roadmap.sh/projects/expense-tracker) project.
+<<<<<<< HEAD
+Inspired by the [Task Tracker project on roadmap.sh](https://roadmap.sh/projects/task-tracker).
+=======
 
 ## Features
 
